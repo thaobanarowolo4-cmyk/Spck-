@@ -1,0 +1,470 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: white;
+}
+body {
+  background: black;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: black;
+  padding: 8px;
+  border-bottom: 2px solid #ff5722;
+  position: sticky;
+    right: 0;
+    top: 0;
+}
+
+.af {
+  font-size: 10px;
+  font-weight: normal;
+  display: block;
+}
+
+.name {
+  font-weight: bold;
+  width: 135%;
+  color: white;
+  font-weight: bold;
+}
+
+.image1 {
+  width: 20%;
+  float: right;
+}
+
+.nav-bar {
+  position: relative;
+  display: inline-block;
+}
+
+.nav-list {
+  position: absolute;
+  display: none;
+  background: black;
+  padding: 71px;
+  margin-top: 23%;
+  
+}
+
+.nav-bar:hover > .nav-list {
+  display: block;
+}
+
+.go {
+  text-decoration: none;
+  display: block;
+  color: white;
+  padding: 50%;
+}
+.body {
+  color: white;
+  background: black;
+  margin-top: 4%;
+}
+.Ar {
+  color: #ff5722;
+}
+
+.icon {
+  width: 50%;
+  display: block;
+  margin: auto;
+  margin-top: 15px;
+}
+.introduction {
+  border-radius: 5%;
+  margin: 18px;
+  padding: 20px;
+  padding-left: 55px;
+  padding-right: 55px;
+  background: #060606;
+  box-shadow: 0.2px 0.2px 1px white;
+}
+.image2 {
+  width: 100%;
+}
+
+.image3 {
+  width: 80%;
+  border: 2px solid #1E1E1E;
+  border-radius: 50%;
+    box-shadow: 5px 5px 25px #ff5722, -5px -5px 25px #ff5722;
+    display: block;
+    margin: auto;
+}
+
+.bt-1 {
+  background: #ff5722;
+  color: white;
+  padding: 15px;
+  border-radius: 2px;
+  border: none;
+  margin-top: 15px;
+}
+
+.bt-2 {
+  padding: 15px;
+  border: none;
+  border-radius: 2px;
+  background: #1E1E1E;
+  box-shadow: 5px 2px 2px #1E1E1E;
+}
+
+.detail {
+  font-size: 10px;
+}
+
+.project {
+  text-align: center;
+  font-weight: bolder;
+  font-size: 30px;
+  margin-top: 35px;
+  color: #ff5722;
+  margin-bottom: 35px;
+}
+.container {
+  margin: 15px;
+}
+
+.one {
+  background: #222226;
+  padding: 30px;
+  border-radius: 3%;
+  margin-top: 20px;
+}
+
+.lorem {
+  margin-top: 10px;
+}
+
+.link {
+  margin-top: 10px;
+  color: #ff5722;
+  display: block;
+  text-decoration: none;
+}
+.pro {
+  color: #ff5722;
+}
+ 
+  .proj {
+    text-decoration: underline;
+    color: #ff5722;
+  }
+  
+  .contact {
+  text-align: center;
+  font-weight: bolder;
+  font-size: 30px;
+  margin-top: 35px;
+  color: #ff5722;
+  margin-bottom: 35px;
+  } 
+  .cont {
+    color: #ff5722;
+    text-decoration: underline;
+  }
+  
+  .fil {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .A {
+    padding: 10px;
+    padding-right: 100px;
+    color: white;
+    background: black;
+    border: 0.5px solid white;
+    margin-top: 25px;
+    display: block;
+    margin: auto;
+  }
+  .C {
+    padding: 10px;
+    padding-right: 100px;
+    display: block;
+    margin: auto;
+    background: black;
+    border: 0.5px solid white;
+
+  }
+  .input-B {
+    margin-top: 10px;
+    outline: none;
+  }
+  .input-C {
+    margin-top: 10px;
+  }
+  
+  .btn {
+    margin-top: 10px;
+  }
+  
+  .btn-small {
+    color: #000;
+    background: #ff5722;
+    font-weight: bolder;
+    border: none;
+    display: block;
+    width: 100%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+  }
+  .process {
+    margin-top: 10%;
+    margin: 3%;
+    padding: 2%;
+    border-radius: 2%;
+  }
+
+.work {
+  text-align: center;
+  color: #ff5722;
+}
+
+.driven {
+  margin-top: 8%;
+  text-align: center;
+}
+
+.container-2 {
+  margin: 5%;
+}
+
+.research {
+  backgound: #222226;
+  padding: 10%;
+  margin-top: 10%;
+  border: 0.5px solid #ff5722;
+}
+
+ .lis {
+   color: #ff5722;
+ }
+
+
+.Newyork {
+  width: 50px;
+  border-radius: 10%;
+}
+
+.idea {
+  text-align: center;
+  background: #2B2B31;
+  margin-top: 20%;
+  margin-bottom: 20%;
+}
+
+.do {
+  text-align: center;
+  padding-top: 10%;
+  font-size: 25px;
+}
+
+.I {
+  padding-top: 3%;
+}
+
+.btn-5 {
+margin-top: 4%;
+margin-bottom: 5%;
+padding: 5%;
+background: #ff5722;
+color: black;
+font-weight: bold;
+border: none;
+border-radius: 2%;
+box-shadow: 2px 2px 2px black;
+}
+
+.year {
+  background: #42445A;
+  padding: 5%;
+  text-align: center;
+  margin: 5%;
+}
+
+.p-completed {
+  background: #42445A;
+  padding: 5%;
+  text-align: center;
+  margin: 5%;
+}
+
+.client {
+  background: #42445A;
+  padding: 5%;
+  text-align: center;
+  margin: 5%;
+}
+
+
+.team-section {
+  text-align: center;
+  margin-top: 20%;
+}
+.team-work {
+  text-align: center;
+  margin-top: 9%;
+}
+
+
+.team-pics-son {
+  width: 80%;
+  margin: auto;
+  margin-top: 20%;
+  
+}
+
+.team-img {
+  width: 80%;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+  box-shadow: 5px 5px 25px #ff5722, -5px -5px 25px #ff5722;
+    display: block;
+    margin: auto;
+}
+
+.team-name {
+  text-align: center;
+  font-weight: bolder;
+  font-size: 20px;
+  margin-top: 9%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 500px) {
+  .body {
+    display: flex;
+  }
+  .image3 {
+    box-shadow: 10px 10px 50px #ff5722, -10px -10px 50px #ff5722;
+  }
+  
+ .detail {
+   font-size: 20px;
+ }
+ 
+ .introduction {
+   border: none;
+   box-shadow: none;
+ }
+ .name {
+   font-size: 25px;
+ }
+ .af {
+   font-size: 18px;
+ }
+ .image2 {
+   margin-top: 18px;
+ }
+ .project {
+   margin-top: 10px;
+ }
+ 
+ .container {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   row-gap: 25px;
+   column-gap: 35px;
+   
+ }
+ 
+ .input {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  
+ }
+ .A {
+   padding: 20px;
+   padding-right: 28%;
+   border: 2px solid #ff5722;
+   font-size: 20px;
+ }
+ .C {
+   margin-top: 5%;
+   padding-right: 65%;
+   padding-top: 8%;
+   padding-bottom: 8%;
+   border: 2px solid #ff5722;
+   font-size: 20px;
+   
+ }
+ .btn-small {
+   font-size: 30px;
+   margin-top: 5%;
+ }
+ 
+ .container-2 {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   column-gap: 5%;
+ }
+   .Newyork {
+     width: 100%;
+   }
+   .nav-list {
+     background: white;
+    
+   }
+ .go {
+   color: #000;
+   font-size: 200%;
+   
+ }
+ 
+ .do {
+   font-size: 69px;
+ }
+ .I {
+   font-size: 30px;
+   
+ }
+ 
+ .btn-5 {
+   font-size: 25px;
+ }
+ 
+ .experience-1 {
+   display: grid;
+   grid-template-columns: auto auto auto;
+   
+ }
+ 
+ .team-pics {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+ }
+ 
+ .team-name {
+   font-size: 30px;
+ }
+ .team-section {
+   font-size: 45px;
+ }
+ 
+ .team-work {
+   font-size: 25px;
+ }
+}
